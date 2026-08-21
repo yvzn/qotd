@@ -1,0 +1,160 @@
+{
+  "book": {
+    "id": "carnegie-how-to-win-friends",
+    "title": "How to Win Friends and Influence People",
+    "author": "Dale Carnegie",
+    "year": 1936
+  },
+  "quotes": [
+    {
+      "id": 1,
+      "text": "You can make more friends in two months by becoming genuinely interested in other people than you can in two years by trying to get other people interested in you.",
+      "context": "Part Two: Six Ways to Make People Like You"
+    },
+    {
+      "id": 2,
+      "text": "A person's name is, to that person, the sweetest and most important sound in any language.",
+      "context": "Part Two: Six Ways to Make People Like You"
+    },
+    {
+      "id": 3,
+      "text": "Any fool can criticize, condemn, and complain — and most fools do. But it takes character and self-control to be understanding and forgiving.",
+      "context": "Part One: Fundamental Techniques in Handling People"
+    },
+    {
+      "id": 4,
+      "text": "The only way to get the best of an argument is to avoid it.",
+      "context": "Part Three: How to Win People to Your Way of Thinking"
+    },
+    {
+      "id": 5,
+      "text": "When dealing with people, remember you are not dealing with creatures of logic, but with creatures of emotion, bristling with prejudice and motivated by pride and vanity.",
+      "context": "Part Three: How to Win People to Your Way of Thinking"
+    },
+    {
+      "id": 6,
+      "text": "You can't win an argument. You can't because if you lose it, you lose it; and if you win it, you lose it.",
+      "context": "Part Three: How to Win People to Your Way of Thinking"
+    },
+    {
+      "id": 7,
+      "text": "The deepest principle in human nature is the craving to be appreciated.",
+      "context": "Part One: Fundamental Techniques in Handling People"
+    },
+    {
+      "id": 8,
+      "text": "If there is any one secret of success, it lies in the ability to get the other person's point of view and see things from that person's angle as well as from your own.",
+      "context": "Part Two: Six Ways to Make People Like You"
+    },
+    {
+      "id": 9,
+      "text": "Actions speak louder than words, and a smile says, 'I like you. You make me happy. I am glad to see you.'",
+      "context": "Part Two: Six Ways to Make People Like You"
+    },
+    {
+      "id": 10,
+      "text": "Be a good listener. Encourage others to talk about themselves.",
+      "context": "Part Two: Six Ways to Make People Like You"
+    },
+    {
+      "id": 11,
+      "text": "Make the other person feel important — and do it sincerely.",
+      "context": "Part Two: Six Ways to Make People Like You"
+    },
+    {
+      "id": 12,
+      "text": "The only way to influence other people is to talk about what they want and show them how to get it.",
+      "context": "Part One: Fundamental Techniques in Handling People"
+    },
+    {
+      "id": 13,
+      "text": "Instead of condemning people, let's try to understand them. Let's try to figure out why they do what they do.",
+      "context": "Part One: Fundamental Techniques in Handling People"
+    },
+    {
+      "id": 14,
+      "text": "If you are wrong, admit it quickly and emphatically.",
+      "context": "Part Three: How to Win People to Your Way of Thinking"
+    },
+    {
+      "id": 15,
+      "text": "Begin in a friendly way.",
+      "context": "Part Three: How to Win People to Your Way of Thinking"
+    },
+    {
+      "id": 16,
+      "text": "Let the other person do a great deal of the talking.",
+      "context": "Part Three: How to Win People to Your Way of Thinking"
+    },
+    {
+      "id": 17,
+      "text": "Let the other person feel that the idea is his or hers.",
+      "context": "Part Three: How to Win People to Your Way of Thinking"
+    },
+    {
+      "id": 18,
+      "text": "Try honestly to see things from the other person's point of view.",
+      "context": "Part Three: How to Win People to Your Way of Thinking"
+    },
+    {
+      "id": 19,
+      "text": "Appeal to the nobler motives.",
+      "context": "Part Three: How to Win People to Your Way of Thinking"
+    },
+    {
+      "id": 20,
+      "text": "Begin with praise and honest appreciation.",
+      "context": "Part Four: Be a Leader"
+    },
+    {
+      "id": 21,
+      "text": "Call attention to people's mistakes indirectly.",
+      "context": "Part Four: Be a Leader"
+    },
+    {
+      "id": 22,
+      "text": "Talk about your own mistakes before criticizing the other person.",
+      "context": "Part Four: Be a Leader"
+    },
+    {
+      "id": 23,
+      "text": "Ask questions instead of giving direct orders.",
+      "context": "Part Four: Be a Leader"
+    },
+    {
+      "id": 24,
+      "text": "Let the other person save face.",
+      "context": "Part Four: Be a Leader"
+    },
+    {
+      "id": 25,
+      "text": "Give the other person a fine reputation to live up to.",
+      "context": "Part Four: Be a Leader"
+    },
+    {
+      "id": 26,
+      "text": "Use encouragement. Make the fault seem easy to correct.",
+      "context": "Part Four: Be a Leader"
+    },
+    {
+      "id": 27,
+      "text": "Arouse in the other person an eager want. He who can do this has the whole world with him. He who cannot walks a lonely way.",
+      "context": "Part One: Fundamental Techniques in Handling People"
+    },
+    {
+      "id": 28,
+      "text": "Don't be afraid of enemies who attack you. Be afraid of the friends who flatter you.",
+      "context": "Part One: Fundamental Techniques in Handling People"
+    },
+    {
+      "id": 29,
+      "text": "The rare individual who unselfishly tries to serve others has an enormous advantage.",
+      "context": "Part Two: Six Ways to Make People Like You"
+    },
+    {
+      "id": 30,
+      "text": "Most of the important things in the world have been accomplished by people who have kept on trying when there seemed to be no hope at all.",
+      "context": "Part Four: Be a Leader"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "book": {
+    "id": "norman-design-everyday-things",
+    "title": "The Design of Everyday Things",
+    "author": "Don Norman",
+    "year": 1988
+  },
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The best designs are often those in which technology is invisible. The technology is there, but it doesn't intrude.",
+      "context": "Chapter 1: Foundations"
+    },
+    {
+      "id": 2,
+      "text": "A designer's job is to make things understandable and usable. Good design is actually a lot harder than bad design.",
+      "context": "Chapter 1: Foundations"
+    },
+    {
+      "id": 3,
+      "text": "Simplicity and elegance are unpopular because they require hard work and discipline to achieve and education to be appreciated.",
+      "context": "Chapter 1: Foundations"
+    },
+    {
+      "id": 4,
+      "text": "The human mind is not particularly good at following many rules or keeping track of many items in working memory.",
+      "context": "Chapter 2: The Psychology of Everyday Actions"
+    },
+    {
+      "id": 5,
+      "text": "People are doing the best they can. If they make errors, the design is wrong.",
+      "context": "Chapter 4: Knowing What To Do"
+    },
+    {
+      "id": 6,
+      "text": "Affordances are the perceived and actual properties of a thing that suggest how it can be used.",
+      "context": "Chapter 2: The Psychology of Everyday Actions"
+    },
+    {
+      "id": 7,
+      "text": "The design of the device must convey, clearly and unambiguously, just what actions are possible and how they should be performed.",
+      "context": "Chapter 2: The Psychology of Everyday Actions"
+    },
+    {
+      "id": 8,
+      "text": "When you use an object, the ease or difficulty of use is largely determined by how well the design conveys its use.",
+      "context": "Chapter 2: The Psychology of Everyday Actions"
+    },
+    {
+      "id": 9,
+      "text": "Good design is a resistance to the temptation to add features. Every feature added to a design is a feature someone has to learn.",
+      "context": "Chapter 3: Knowledge in the Head and in the World"
+    },
+    {
+      "id": 10,
+      "text": "Constraints are powerful tools for design. They eliminate wrong alternatives and simplify the user's decision-making process.",
+      "context": "Chapter 3: Knowledge in the Head and in the World"
+    },
+    {
+      "id": 11,
+      "text": "The presence of a good conceptual model is essential to good design.",
+      "context": "Chapter 2: The Psychology of Everyday Actions"
+    },
+    {
+      "id": 12,
+      "text": "Visibility is the most important principle of good design. If things are not visible, they are not used.",
+      "context": "Chapter 1: Foundations"
+    },
+    {
+      "id": 13,
+      "text": "To design truly elegant solutions requires understanding the psychology of people and the technology available.",
+      "context": "Chapter 1: Foundations"
+    },
+    {
+      "id": 14,
+      "text": "The design of everyday things is just as much psychology as it is technology.",
+      "context": "Chapter 1: Foundations"
+    },
+    {
+      "id": 15,
+      "text": "Feedback is critical. Without it, the user is lost and confused.",
+      "context": "Chapter 4: Knowing What To Do"
+    },
+    {
+      "id": 16,
+      "text": "The best error message is one that never appears. Design systems so errors do not happen.",
+      "context": "Chapter 5: To Err Is Human"
+    },
+    {
+      "id": 17,
+      "text": "When a person makes an error, the blame lies with the design, not the user.",
+      "context": "Chapter 5: To Err Is Human"
+    },
+    {
+      "id": 18,
+      "text": "Conventions exist because they simplify and speed up understanding. Breaking them without good reason is poor design.",
+      "context": "Chapter 4: Knowing What To Do"
+    },
+    {
+      "id": 19,
+      "text": "The user must always feel in control. The design should empower, never surprise or confuse.",
+      "context": "Chapter 2: The Psychology of Everyday Actions"
+    },
+    {
+      "id": 20,
+      "text": "A poorly designed system makes the user feel stupid. A well-designed system makes the designer responsible.",
+      "context": "Chapter 5: To Err Is Human"
+    },
+    {
+      "id": 21,
+      "text": "Consistency is one of the most powerful tools of good design. It allows people to apply their prior knowledge to new situations.",
+      "context": "Chapter 4: Knowing What To Do"
+    },
+    {
+      "id": 22,
+      "text": "The most important principle of design is that the user always feels in control. Technology should not intrude.",
+      "context": "Chapter 2: The Psychology of Everyday Actions"
+    },
+    {
+      "id": 23,
+      "text": "Good design is honest. It does not try to manipulate the user or deceive.",
+      "context": "Chapter 1: Foundations"
+    },
+    {
+      "id": 24,
+      "text": "Good design is invisible. It doesn't get in the way and lets the user accomplish their goal.",
+      "context": "Chapter 1: Foundations"
+    },
+    {
+      "id": 25,
+      "text": "The gulf of execution is the gap between what users try to do and what the system allows them to do.",
+      "context": "Chapter 2: The Psychology of Everyday Actions"
+    },
+    {
+      "id": 26,
+      "text": "The gulf of evaluation is the gap between what the system provides and what the user is able to perceive.",
+      "context": "Chapter 2: The Psychology of Everyday Actions"
+    },
+    {
+      "id": 27,
+      "text": "Mapping is the relationship between controls and their effects. Good mapping reduces the gulf of execution.",
+      "context": "Chapter 3: Knowledge in the Head and in the World"
+    },
+    {
+      "id": 28,
+      "text": "The most important attribute of a good design is its ability to prevent problems before they occur.",
+      "context": "Chapter 5: To Err Is Human"
+    },
+    {
+      "id": 29,
+      "text": "Design is not about how it looks. Design is about how it works.",
+      "context": "Chapter 1: Foundations"
+    },
+    {
+      "id": 30,
+      "text": "The real problem with the world is that there are more people than there is intelligence.",
+      "context": "Chapter 5: To Err Is Human"
+    }
+  ]
+}

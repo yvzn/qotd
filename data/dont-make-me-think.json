@@ -1,0 +1,160 @@
+{
+  "book": {
+    "id": "krug-dont-make-me-think",
+    "title": "Don't Make Me Think",
+    "author": "Steve Krug",
+    "year": 2000
+  },
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Don't make me think. It's the overarching principle. The pages should be self-evident.",
+      "context": "Chapter 1: How Web Users Really Use Websites"
+    },
+    {
+      "id": 2,
+      "text": "Every site element should be immediately recognizable and unambiguous.",
+      "context": "Chapter 1: How Web Users Really Use Websites"
+    },
+    {
+      "id": 3,
+      "text": "Clarity trumps cleverness. If nobody knows what it is, nobody's going to use it.",
+      "context": "Chapter 1: How Web Users Really Use Websites"
+    },
+    {
+      "id": 4,
+      "text": "Users spend most of their time on other websites. This means that users prefer your site to work the same way as all the other sites they know.",
+      "context": "Chapter 2: How People Really Use The Web"
+    },
+    {
+      "id": 5,
+      "text": "Web users are selfish, impatient, and task-focused. Don't make them work for you.",
+      "context": "Chapter 2: How People Really Use The Web"
+    },
+    {
+      "id": 6,
+      "text": "The average user has neither the time nor the inclination to read anything unnecessary.",
+      "context": "Chapter 3: Billboard Design 101"
+    },
+    {
+      "id": 7,
+      "text": "Navigation should tell you where you are, where you can go, and how to get there.",
+      "context": "Chapter 4: Animal Crackers and Norwegian Wood"
+    },
+    {
+      "id": 8,
+      "text": "People create mental models of how things work. When your site doesn't match their model, you confuse them.",
+      "context": "Chapter 4: Animal Crackers and Norwegian Wood"
+    },
+    {
+      "id": 9,
+      "text": "Omitting words doesn't make things clearer. It makes them harder to use.",
+      "context": "Chapter 3: Billboard Design 101"
+    },
+    {
+      "id": 10,
+      "text": "Most people search rather than browse. Make your search obvious and effective.",
+      "context": "Chapter 6: Why People Don't Read Your Web Pages"
+    },
+    {
+      "id": 11,
+      "text": "People rarely read pages word by word. They scan, skim, and search.",
+      "context": "Chapter 6: Why People Don't Read Your Web Pages"
+    },
+    {
+      "id": 12,
+      "text": "Headings are incredibly important. They allow people to quickly scan and understand the page.",
+      "context": "Chapter 6: Why People Don't Read Your Web Pages"
+    },
+    {
+      "id": 13,
+      "text": "Eliminate unnecessary words. Every word on your page should earn its space.",
+      "context": "Chapter 3: Billboard Design 101"
+    },
+    {
+      "id": 14,
+      "text": "The best web designs are invisible. They let the user accomplish their goal without thinking.",
+      "context": "Chapter 1: How Web Users Really Use Websites"
+    },
+    {
+      "id": 15,
+      "text": "Make it obvious. Don't rely on users to figure out how your site works.",
+      "context": "Chapter 1: How Web Users Really Use Websites"
+    },
+    {
+      "id": 16,
+      "text": "Consistency is critical. Use the same conventions throughout your site.",
+      "context": "Chapter 4: Animal Crackers and Norwegian Wood"
+    },
+    {
+      "id": 17,
+      "text": "Your home page should answer the obvious questions. Who is this? What do they do? How do I use it?",
+      "context": "Chapter 7: Street Signs and Breadcrumbs"
+    },
+    {
+      "id": 18,
+      "text": "Minimize noise. Every element on your page should have a clear purpose.",
+      "context": "Chapter 3: Billboard Design 101"
+    },
+    {
+      "id": 19,
+      "text": "Users don't mind a lot of information. They mind a lot of irrelevant information.",
+      "context": "Chapter 3: Billboard Design 101"
+    },
+    {
+      "id": 20,
+      "text": "Good design is not about making things pretty. It's about making things usable.",
+      "context": "Chapter 1: How Web Users Really Use Websites"
+    },
+    {
+      "id": 21,
+      "text": "Test your site with real users. You'll be surprised what you learn.",
+      "context": "Chapter 9: Usability Testing on 10 Cents a Day"
+    },
+    {
+      "id": 22,
+      "text": "Focus groups are good for giving you ideas. But don't rely on them to validate your design.",
+      "context": "Chapter 9: Usability Testing on 10 Cents a Day"
+    },
+    {
+      "id": 23,
+      "text": "The most important thing to test is whether people can use your site without getting lost.",
+      "context": "Chapter 9: Usability Testing on 10 Cents a Day"
+    },
+    {
+      "id": 24,
+      "text": "If the site isn't obviously useful, you don't stand a chance.",
+      "context": "Chapter 2: How People Really Use The Web"
+    },
+    {
+      "id": 25,
+      "text": "Treat your users like they're intelligent but busy. They need to get their task done quickly.",
+      "context": "Chapter 2: How People Really Use The Web"
+    },
+    {
+      "id": 26,
+      "text": "Good design is making something memorable and fun. But if the user can't use it, it's not good design.",
+      "context": "Chapter 1: How Web Users Really Use Websites"
+    },
+    {
+      "id": 27,
+      "text": "Don't use cutting-edge web techniques just to show you can. Use them only if they help the user.",
+      "context": "Chapter 8: The Top Things I Don't Do"
+    },
+    {
+      "id": 28,
+      "text": "Every click and page load that isn't absolutely necessary is a step away from your goal.",
+      "context": "Chapter 2: How People Really Use The Web"
+    },
+    {
+      "id": 29,
+      "text": "Your site's most important job is to tell people what they're looking at.",
+      "context": "Chapter 7: Street Signs and Breadcrumbs"
+    },
+    {
+      "id": 30,
+      "text": "Good web design is about removing obstacles. Not about creating experiences.",
+      "context": "Chapter 1: How Web Users Really Use Websites"
+    }
+  ]
+}
