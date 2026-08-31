@@ -1,0 +1,25 @@
+{
+  "book": {
+    "id": "phoenix-project",
+    "title": "The Phoenix Project",
+    "author": "Gene Kim, Kevin Behr, George Spafford",
+    "year": 2013
+  },
+  "quotes": [
+    { "id": 1, "text": "Work in small batches to find problems sooner.", "context": "on flow and batching" },
+    { "id": 2, "text": "Improve flow by reducing handoffs and queues.", "context": "on optimizing flow" },
+    { "id": 3, "text": "Visible work beats hidden work.", "context": "on visibility" },
+    { "id": 4, "text": "Fix problems at the source, not with temporary patches.", "context": "on fixing root cause" },
+    { "id": 5, "text": "Automate repetitive tasks to free capacity.", "context": "on automation" },
+    { "id": 6, "text": "Make problems repeatable and solvable.", "context": "on debugging practice" },
+    { "id": 7, "text": "Integrate learning into daily work.", "context": "on learning culture" },
+    { "id": 8, "text": "Prioritize flow, feedback, and continual learning.", "context": "on improvement pillars" },
+    { "id": 9, "text": "Empower teams to make changes safely.", "context": "on autonomy" },
+    { "id": 10, "text": "Shorten lead time from idea to production.", "context": "on lead time" },
+    { "id": 11, "text": "Measure outcomes, not just activity.", "context": "on metrics" },
+    { "id": 12, "text": "Try something small; learn quickly and iterate.", "context": "on experimentation" },
+    { "id": 13, "text": "Stop the line to fix abnormalities fast.", "context": "on quick remediation" },
+    { "id": 14, "text": "Shared purpose aligns cross-functional teams.", "context": "on alignment" },
+    { "id": 15, "text": "Make the work visible, then improve it.", "context": "on visualizing work" }
+  ]
+}
