@@ -1,0 +1,25 @@
+{
+  "book": {
+    "id": "unicorn-project",
+    "title": "The Unicorn Project",
+    "author": "Gene Kim",
+    "year": 2019
+  },
+  "quotes": [
+    { "id": 1, "text": "Make the work visible to understand flow.", "context": "on visibility" },
+    { "id": 2, "text": "Localize responsibility to speed fixes.", "context": "on ownership" },
+    { "id": 3, "text": "Improve daily by integrating feedback.", "context": "on feedback loops" },
+    { "id": 4, "text": "Focus on developer experience and flow.", "context": "on dev experience" },
+    { "id": 5, "text": "Celebrate small wins and learning.", "context": "on culture" },
+    { "id": 6, "text": "Build safety nets to move faster.", "context": "on reliability" },
+    { "id": 7, "text": "Enable fast, reversible changes.", "context": "on deployment" },
+    { "id": 8, "text": "Reduce cognitive load for teams.", "context": "on simplification" },
+    { "id": 9, "text": "Protect flow from interruptions.", "context": "on focus" },
+    { "id": 10, "text": "Measure improvements with real metrics.", "context": "on metrics" },
+    { "id": 11, "text": "Invest in tooling to remove friction.", "context": "on tooling" },
+    { "id": 12, "text": "Share knowledge to reduce bus factor.", "context": "on knowledge sharing" },
+    { "id": 13, "text": "Practice continuous refactoring.", "context": "on code health" },
+    { "id": 14, "text": "Collaborate across silos to accelerate.", "context": "on collaboration" },
+    { "id": 15, "text": "Treat failures as learning opportunities.", "context": "on blameless learning" }
+  ]
+}
