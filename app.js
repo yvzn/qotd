@@ -2,6 +2,8 @@ const BOOK_FILES = [
   'data/how-to-win-friends.json',
   'data/design-of-everyday-things.json',
   'data/dont-make-me-think.json',
+  'data/phoenix-project.json',
+  'data/unicorn-project.json',
 ];
 
 function dateToIndex(dateStr, count) {

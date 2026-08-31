@@ -6,20 +6,125 @@
     "year": 2019
   },
   "quotes": [
-    { "id": 1, "text": "Make the work visible to understand flow.", "context": "on visibility" },
-    { "id": 2, "text": "Localize responsibility to speed fixes.", "context": "on ownership" },
-    { "id": 3, "text": "Improve daily by integrating feedback.", "context": "on feedback loops" },
-    { "id": 4, "text": "Focus on developer experience and flow.", "context": "on dev experience" },
-    { "id": 5, "text": "Celebrate small wins and learning.", "context": "on culture" },
-    { "id": 6, "text": "Build safety nets to move faster.", "context": "on reliability" },
-    { "id": 7, "text": "Enable fast, reversible changes.", "context": "on deployment" },
-    { "id": 8, "text": "Reduce cognitive load for teams.", "context": "on simplification" },
-    { "id": 9, "text": "Protect flow from interruptions.", "context": "on focus" },
-    { "id": 10, "text": "Measure improvements with real metrics.", "context": "on metrics" },
-    { "id": 11, "text": "Invest in tooling to remove friction.", "context": "on tooling" },
-    { "id": 12, "text": "Share knowledge to reduce bus factor.", "context": "on knowledge sharing" },
-    { "id": 13, "text": "Practice continuous refactoring.", "context": "on code health" },
-    { "id": 14, "text": "Collaborate across silos to accelerate.", "context": "on collaboration" },
-    { "id": 15, "text": "Treat failures as learning opportunities.", "context": "on blameless learning" }
+    {
+      "id": 1,
+      "ideal": "Locality and Simplicity",
+      "text": "Simplicity is important because it enables locality... Teams can quickly and independently develop, test, and deploy value to customers.",
+      "context": "Locality and Simplicity"
+    },
+    {
+      "id": 2,
+      "ideal": "Locality and Simplicity",
+      "text": "Locality in our code is what keeps systems loosely coupled, enabling us to deliver features faster.",
+      "context": "Locality and Simplicity"
+    },
+    {
+      "id": 3,
+      "ideal": "Locality and Simplicity",
+      "text": "In tightly coupled and complected systems, it's nearly impossible to change anything... even the smallest changes can cause wildly unpredictable effects in distant parts of the system.",
+      "context": "Locality and Simplicity"
+    },
+    {
+      "id": 4,
+      "ideal": "Focus, Flow, and Joy",
+      "text": "This fast and frequent feedback is such a big part of achieving the Second Ideal of Focus, Flow, and Joy.",
+      "context": "Focus, Flow, and Joy"
+    },
+    {
+      "id": 5,
+      "ideal": "Focus, Flow, and Joy",
+      "text": "Do we work in small batches, ideally single-piece flow, getting fast and continual feedback on our work?",
+      "context": "Focus, Flow, and Joy"
+    },
+    {
+      "id": 6,
+      "ideal": "Focus, Flow, and Joy",
+      "text": "Everyone around here thinks features are important... Developers cannot be productive without a great build, integration, and test process.",
+      "context": "Focus, Flow, and Joy"
+    },
+    {
+      "id": 7,
+      "ideal": "Improvement of Daily Work",
+      "text": "The Third Ideal is Improvement of Daily Work... we must elevate improvement of daily work over daily work itself.",
+      "context": "Improvement of Daily Work"
+    },
+    {
+      "id": 8,
+      "ideal": "Improvement of Daily Work",
+      "text": "The famous Andon cord... When anyone encounters a problem, everyone is expected to ask for help... They are thanked for doing so, because it is an opportunity to improve daily work.",
+      "context": "Improvement of Daily Work"
+    },
+    {
+      "id": 9,
+      "ideal": "Improvement of Daily Work",
+      "text": "Technical debt is what you feel the next time you want to make a change.",
+      "context": "Attributed in the book to Ward Cunningham"
+    },
+    {
+      "id": 10,
+      "ideal": "Psychological Safety",
+      "text": "The Fourth Ideal is Psychological Safety... solving problems requires prevention, which requires honesty, and honesty requires the absence of fear.",
+      "context": "Psychological Safety"
+    },
+    {
+      "id": 11,
+      "ideal": "Psychological Safety",
+      "text": "Punishing failure and 'shooting the messenger' only cause people to hide their mistakes, and eventually, all desire to innovate is completely extinguished.",
+      "context": "Psychological Safety"
+    },
+    {
+      "id": 12,
+      "ideal": "Psychological Safety",
+      "text": "No one will take risks, experiment, or innovate in a culture of fear, where people are afraid to tell the boss bad news.",
+      "context": "Psychological Safety"
+    },
+    {
+      "id": 13,
+      "ideal": "Customer Focus",
+      "text": "The Fifth Ideal is Customer Focus, where we ruthlessly question whether something actually matters to our customers.",
+      "context": "Customer Focus"
+    },
+    {
+      "id": 14,
+      "ideal": "Customer Focus",
+      "text": "When engineers think of 'the customer' in the abstract instead of as a real person, you rarely get the right outcomes.",
+      "context": "Customer Focus"
+    },
+    {
+      "id": 15,
+      "ideal": "Platform Engineering / Developer Productivity",
+      "text": "Now some of the best engineers in the company are working on making everyone else more productive. That's the way it should be.",
+      "context": "Platform Engineering / Developer Productivity"
+    },
+    {
+      "id": 16,
+      "ideal": "DevOps Metrics",
+      "text": "Code deployment lead time, code deployment frequency, and time to resolve problems are predictive of software delivery, operational performance, and organizational performance.",
+      "context": "DevOps Metrics"
+    },
+    {
+      "id": 17,
+      "ideal": "Continuous Delivery",
+      "text": "Without automated testing, the more code we write, the more money it takes for us to test.",
+      "context": "Continuous Delivery"
+    },
+    {
+      "id": 18,
+      "ideal": "Leadership",
+      "text": "For the leader, it no longer means directing and controlling, but guiding, enabling, and removing obstacles.",
+      "context": "Leadership"
+    },
+    {
+      "id": 19,
+      "ideal": "Learning Organization",
+      "text": "Every incident is a learning opportunity, an unplanned investment that was made without our consent.",
+      "context": "Attributed in the book to John Allspaw"
+    },
+    {
+      "id": 20,
+      "ideal": "Systems Thinking",
+      "text": "As Sensei W. Edwards Deming once observed, 'a bad system will beat a good person every time.'",
+      "context": "Systems Thinking"
+    }
   ]
 }

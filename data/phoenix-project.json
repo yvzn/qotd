@@ -6,20 +6,105 @@
     "year": 2013
   },
   "quotes": [
-    { "id": 1, "text": "Work in small batches to find problems sooner.", "context": "on flow and batching" },
-    { "id": 2, "text": "Improve flow by reducing handoffs and queues.", "context": "on optimizing flow" },
-    { "id": 3, "text": "Visible work beats hidden work.", "context": "on visibility" },
-    { "id": 4, "text": "Fix problems at the source, not with temporary patches.", "context": "on fixing root cause" },
-    { "id": 5, "text": "Automate repetitive tasks to free capacity.", "context": "on automation" },
-    { "id": 6, "text": "Make problems repeatable and solvable.", "context": "on debugging practice" },
-    { "id": 7, "text": "Integrate learning into daily work.", "context": "on learning culture" },
-    { "id": 8, "text": "Prioritize flow, feedback, and continual learning.", "context": "on improvement pillars" },
-    { "id": 9, "text": "Empower teams to make changes safely.", "context": "on autonomy" },
-    { "id": 10, "text": "Shorten lead time from idea to production.", "context": "on lead time" },
-    { "id": 11, "text": "Measure outcomes, not just activity.", "context": "on metrics" },
-    { "id": 12, "text": "Try something small; learn quickly and iterate.", "context": "on experimentation" },
-    { "id": 13, "text": "Stop the line to fix abnormalities fast.", "context": "on quick remediation" },
-    { "id": 14, "text": "Shared purpose aligns cross-functional teams.", "context": "on alignment" },
-    { "id": 15, "text": "Make the work visible, then improve it.", "context": "on visualizing work" }
+    {
+      "id": 1,
+      "text": "Improving daily work is even more important than doing daily work.",
+      "context": "Continuous Improvement / Kaizen"
+    },
+    {
+      "id": 2,
+      "text": "Any improvements made anywhere besides the bottleneck are an illusion.",
+      "context": "Theory of Constraints / Bottleneck Management"
+    },
+    {
+      "id": 3,
+      "text": "In any value stream, there is always a direction of flow, and there is always one and only constraint; any improvement not made at that constraint is an illusion.",
+      "context": "Value Stream Optimization"
+    },
+    {
+      "id": 4,
+      "text": "Until code is in production, no value is actually being generated, because it's merely WIP stuck in the system.",
+      "context": "Flow / Delivering Business Value"
+    },
+    {
+      "id": 5,
+      "text": "We increase flow by making work visible, by reducing batch sizes and intervals of work, and by building quality in, preventing defects from being passed to downstream work centers.",
+      "context": "Flow / Lean Delivery"
+    },
+    {
+      "id": 6,
+      "text": "Being able to take needless work out of the system is more important than being able to put more work into the system.",
+      "context": "Waste Elimination / Lean Thinking"
+    },
+    {
+      "id": 7,
+      "text": "Everyone needs idle time, or slack time. If no one has slack time, WIP gets stuck in the system... stuck in queues, just waiting.",
+      "context": "Capacity Management / Work In Progress"
+    },
+    {
+      "id": 8,
+      "text": "How can we manage production if we don't know what the demand, priorities, status of work in process, and resource availability are?",
+      "context": "Operational Visibility / Work Management"
+    },
+    {
+      "id": 9,
+      "text": "We make our system of work safer by creating fast, frequent, high quality information flow... This allows us to detect and remediate problems while they are smaller, cheaper, and easier to fix.",
+      "context": "Feedback Loops / Operational Excellence"
+    },
+    {
+      "id": 10,
+      "text": "The Second Way shows us how to shorten and amplify feedback loops, so we can fix quality at the source and avoid rework.",
+      "context": "DevOps Three Ways / Feedback"
+    },
+    {
+      "id": 11,
+      "text": "There should be absolutely no way that the Dev and QA environments don't match the production environment.",
+      "context": "Environment Consistency / Reliability"
+    },
+    {
+      "id": 12,
+      "text": "We need to create a culture that reinforces the value of taking risks and learning from failure and the need for repetition and practice to create mastery.",
+      "context": "Learning Culture / Psychological Safety"
+    },
+    {
+      "id": 13,
+      "text": "Practice creates habits, and habits create mastery of any process or skill.",
+      "context": "Continuous Learning / Mastery"
+    },
+    {
+      "id": 14,
+      "text": "A great team doesn't mean that they had the smartest people. What made those teams great is that everyone trusted one another.",
+      "context": "Trust / Team Effectiveness"
+    },
+    {
+      "id": 15,
+      "text": "DevOps... is Product Management, Development, IT Operations, and even Information Security all working together and supporting one another.",
+      "context": "Cross-Functional Collaboration"
+    },
+    {
+      "id": 16,
+      "text": "Technical debt... comes from taking shortcuts... If an organization doesn't pay down its technical debt, every calorie in the organization can be spent just paying interest, in the form of unplanned work.",
+      "context": "Technical Debt / Sustainability"
+    },
+    {
+      "id": 17,
+      "text": "Remember, unplanned work kills your ability to do planned work, so you must always do whatever it takes to eradicate it.",
+      "context": "Operational Load / Firefighting"
+    },
+    {
+      "id": 18,
+      "text": "When you spend all your time firefighting, there's little time or energy left for planning.",
+      "context": "Operational Excellence / Technical Debt"
+    },
+    {
+      "id": 19,
+      "text": "Every time that we let Brent fix something that none of us can replicate, Brent gets a little smarter, and the entire system gets dumber.",
+      "context": "Knowledge Sharing / Bus Factor"
+    },
+    {
+      "id": 20,
+      "text": "Every company is a technology company, regardless of what business they think they're in.",
+      "context": "IT as a Strategic Business Capability"
+    }
   ]
 }
