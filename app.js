@@ -6,10 +6,10 @@ const BOOK_FILES = [
   'data/unicorn-project.json',
 ];
 
-function dateToIndex(dateStr, count) {
+function dateToIndex(seedStr, count) {
   let hash = 0;
-  for (let i = 0; i < dateStr.length; i++) {
-    hash = Math.imul(31, hash) + dateStr.charCodeAt(i) | 0;
+  for (let i = 0; i < seedStr.length; i++) {
+    hash = (Math.imul(31, hash) + seedStr.charCodeAt(i)) | 0;
   }
   return Math.abs(hash) % count;
 }
@@ -21,34 +21,46 @@ function formatDate(dateStr) {
   });
 }
 
-async function loadQuotes() {
+async function loadBooks() {
   const results = await Promise.all(
     BOOK_FILES.map(f => fetch(f).then(r => r.json()))
   );
-  const pool = [];
-  for (const data of results) {
-    for (const q of data.quotes) {
-      pool.push({ ...q, bookTitle: data.book.title, author: data.book.author });
-    }
-  }
-  return pool;
+
+  return results.map(data => ({
+    title: data.book.title,
+    author: data.book.author,
+    quotes: data.quotes
+  }));
+}
+
+function pickQuoteForDate(books, dateStr) {
+  const bookIdx = dateToIndex(`${dateStr}:book`, books.length);
+  const book = books[bookIdx];
+
+  const quoteIdx = dateToIndex(`${dateStr}:quote:${book.title}`, book.quotes.length);
+  const q = book.quotes[quoteIdx];
+
+  return {
+    text: q.text,
+    author: q.author || book.author,
+    bookTitle: book.title,
+  };
 }
 
 async function render() {
   const today = new Date().toISOString().slice(0, 10);
-  let pool;
+  let quote;
 
   try {
-    pool = await loadQuotes();
+    const books = await loadBooks();
+    quote = pickQuoteForDate(books, today);
   } catch {
-    pool = [{
+    quote = {
       text: 'The deepest principle in human nature is the craving to be appreciated.',
       author: 'Dale Carnegie',
       bookTitle: 'How to Win Friends and Influence People',
-    }];
+    };
   }
-
-  const quote = pool[dateToIndex(today, pool.length)];
 
   document.getElementById('quote-text').textContent = quote.text;
   document.getElementById('quote-attribution').textContent =
