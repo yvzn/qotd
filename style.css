@@ -84,3 +84,36 @@ footer {
   color: var(--date);
   letter-spacing: 0.03em;
 }
+
+#previous-quote {
+  position: fixed;
+  left: 2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--attr);
+  cursor: pointer;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2.25rem;
+  line-height: 1;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+}
+
+#previous-quote:hover,
+#previous-quote:focus {
+  color: var(--text);
+  outline: 2px solid var(--mark);
+  outline-offset: 0.25rem;
+}
+
+@media (max-width: 640px) {
+  #previous-quote {
+    top: auto;
+    bottom: 1rem;
+    left: 1rem;
+    transform: none;
+  }
+}

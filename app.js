@@ -21,6 +21,12 @@ function formatDate(dateStr) {
   });
 }
 
+function previousDate(dateStr) {
+  const date = new Date(`${dateStr}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() - 1);
+  return date.toISOString().slice(0, 10);
+}
+
 async function loadBooks() {
   const results = await Promise.all(
     BOOK_FILES.map(f => fetch(f).then(r => r.json()))
@@ -49,23 +55,36 @@ function pickQuoteForDate(books, dateStr) {
 
 async function render() {
   const today = new Date().toISOString().slice(0, 10);
-  let quote;
+  let selectedDate = today;
+  let books;
 
   try {
-    const books = await loadBooks();
-    quote = pickQuoteForDate(books, today);
+    books = await loadBooks();
   } catch {
-    quote = {
-      text: 'The deepest principle in human nature is the craving to be appreciated.',
-      author: 'Dale Carnegie',
-      bookTitle: 'How to Win Friends and Influence People',
-    };
+    books = null;
   }
 
-  document.getElementById('quote-text').textContent = quote.text;
-  document.getElementById('quote-attribution').textContent =
-    `— ${quote.author} · ${quote.bookTitle}`;
-  document.getElementById('quote-date').textContent = formatDate(today);
+  function showQuote(dateStr) {
+    const quote = books
+      ? pickQuoteForDate(books, dateStr)
+      : {
+          text: 'The deepest principle in human nature is the craving to be appreciated.',
+          author: 'Dale Carnegie',
+          bookTitle: 'How to Win Friends and Influence People',
+        };
+
+    document.getElementById('quote-text').textContent = quote.text;
+    document.getElementById('quote-attribution').textContent =
+      `— ${quote.author} · ${quote.bookTitle}`;
+    document.getElementById('quote-date').textContent = formatDate(dateStr);
+  }
+
+  document.getElementById('previous-quote').addEventListener('click', () => {
+    selectedDate = previousDate(selectedDate);
+    showQuote(selectedDate);
+  });
+
+  showQuote(selectedDate);
 
   document.querySelector('main').classList.add('visible');
 }
